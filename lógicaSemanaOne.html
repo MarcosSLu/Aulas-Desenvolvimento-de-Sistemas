@@ -1,0 +1,53 @@
+<script>
+    // POSITIVO, NEGATIVO OU ZERO
+    let numeroPositivo = prompt("Digite um número para saber se é positivo, negativo ou zero:");
+
+    if (numeroPositivo > 0) {
+        document.write("Você digitou: " + numeroPositivo + "<br>");
+        document.write("O número é positivo<br><br>");
+    } else if (numeroPositivo < 0) {
+        document.write("Você digitou: " + numeroPositivo + "<br>");
+        document.write("O número é negativo<br><br>");
+    } else {
+        document.write("Você digitou: " + numeroPositivo + "<br>");
+        document.write("O número é zero<br><br>");
+    }
+
+
+    // PAR OU ÍMPAR
+    let numeroPar = prompt("Digite um número para saber se é par ou ímpar:");
+
+    if (numeroPar % 2 === 0) {
+        document.write("Você digitou: " + numeroPar + "<br>");
+        document.write("O número é par<br><br>");
+    } else {
+        document.write("Você digitou: " + numeroPar + "<br>");
+        document.write("O número é ímpar<br><br>");
+    }
+
+
+    // MÚLTIPLO DE 5
+    let numeroMultiplo = prompt("Digite um número para saber se é múltiplo de 5:");
+
+    if (numeroMultiplo % 5 === 0) {
+        document.write("Você digitou: " + numeroMultiplo + "<br>");
+        document.write("É múltiplo de 5<br><br>");
+    } else {
+        document.write("Você digitou: " + numeroMultiplo + "<br>");
+        document.write("Não é múltiplo de 5<br><br>");
+    }
+
+
+    // HABILITAÇÃO
+    let idadePessoa = prompt("Digite sua idade para saber se pode tirar habilitação:");
+
+    
+    if (idadePessoa >= 18) {
+        document.write("Sua idade: " + idadePessoa + "<br>");
+        document.write("Pode tirar habilitação no Brasil<br>");
+    } else {
+        document.write("Sua idade: " + idadePessoa + "<br>");
+        document.write("Não pode tirar habilitação no Brasil<br>");
+    }
+
+</script>

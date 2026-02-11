@@ -1,0 +1,12 @@
+COMO EU CONSIGO SABER SE:
+
+1.	Um número é positivo, negativo ou zero?
+2.	A pessoa pode ou não tirar habilitação no Brasil?
+3.	O número é múltiplo de 5?
+4.	Um número é par ou ímpar?
+
+
+
+
+
+VS CODE
